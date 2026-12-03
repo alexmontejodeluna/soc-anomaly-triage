@@ -11,7 +11,7 @@ Small and mid-size security teams face two competing failures with static SIEM r
 ## Quickstart (Run Locally in 60 Seconds)
 
 ```bash
-git clone https://github.com/xx636xx/soc-anomaly-triage.git
+git clone https://github.com/alexmontejodeluna/soc-anomaly-triage.git
 cd soc-anomaly-triage
 
 python -m venv .venv
